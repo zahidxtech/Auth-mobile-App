@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "ZahidxAuth",
+    "slug": "zahidxtech",
+    "version": "1.0.0",
+    "scheme": "zahidxtech",
+    "orientation": "portrait",
+    "icon": "./icon.png",
+    "android": {
+      "package": "site.zahidtech.app"
+    },
+    "ios": {
+      "bundleIdentifier": "site.zahidtech.app"
+    },
+    "plugins": [
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ea969562-64d8-4679-b2f8-b016b2938469"
+      }
+    }
+  }
+}
